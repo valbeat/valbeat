@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Takuma Kajikawa's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 35, Total Commits in 2026 : 1451, Total PRs: 503, Total PRs Reviewed: 414, Total Issues: 65, Contributed to (last year): 27</desc>
+        <desc id="descId">Total Stars Earned: 35, Total Commits in 2026 : 1452, Total PRs: 504, Total PRs Reviewed: 414, Total Issues: 65, Contributed to (last year): 21</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -55,7 +55,7 @@
       opacity: 0.2;
     }
     .rank-circle {
-      stroke-dashoffset: 45.727667107751834;
+      stroke-dashoffset: 45.72431173716811;
       stroke: #2aa889;
       stroke-dasharray: 250;
       fill: none;
@@ -71,7 +71,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 45.727667107751834;
+        stroke-dashoffset: 45.72431173716811;
       }
     }
   
@@ -176,7 +176,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >503</text>
+      >504</text>
     </g>
   </g><g transform="translate(0, 72)">
     <g class="stagger" transform="translate(25, 0)">
@@ -221,7 +221,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >27</text>
+      >21</text>
     </g>
   </g>
     </svg>
